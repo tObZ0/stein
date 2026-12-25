@@ -1,6 +1,6 @@
-# Deploy with: fly launch --copy-config --now
+# The app name becomes the address: https://stein-reader.fly.dev
 app = "stein-reader"
-primary_region = "fra"
+primary_region = "iad"
 
 [http_service]
   internal_port = 80
